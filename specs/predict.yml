@@ -1,0 +1,32 @@
+---
+tags:
+  - Predictions
+summary: Predict an image
+consumes:
+  - multipart/form-data
+parameters:
+  - name: image
+    in: formData
+    type: file
+    required: true
+    description: Image file to classify (png/jpg/jpeg)
+responses:
+  200:
+    description: Prediction result JSON
+    schema:
+      type: object
+      properties:
+        success:
+          type: boolean
+        predicted_class:
+          type: string
+        confidence:
+          type: number
+        top3_predictions:
+          type: array
+          items:
+            type: object
+  400:
+    description: Bad request (missing or invalid file)
+  500:
+    description: Server error during prediction

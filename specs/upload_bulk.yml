@@ -1,0 +1,33 @@
+---
+tags:
+  - Upload
+summary: Upload multiple files for retraining
+consumes:
+  - multipart/form-data
+parameters:
+  - name: files[]
+    in: formData
+    type: file
+    required: true
+    description: Multiple image files
+  - name: class_name
+    in: formData
+    type: string
+    required: false
+    description: Optional class name to assign to all uploaded files
+responses:
+  200:
+    description: Upload summary
+    schema:
+      type: object
+      properties:
+        success:
+          type: boolean
+        uploaded_count:
+          type: integer
+        files:
+          type: array
+          items:
+            type: object
+  400:
+    description: No files provided

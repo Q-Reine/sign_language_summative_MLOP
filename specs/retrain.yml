@@ -1,0 +1,16 @@
+---
+tags:
+  - Training
+summary: Trigger retraining with uploaded data
+responses:
+  200:
+    description: Retraining started
+    schema:
+      type: object
+      properties:
+        success:
+          type: boolean
+        message:
+          type: string
+  400:
+    description: Retraining already in progress

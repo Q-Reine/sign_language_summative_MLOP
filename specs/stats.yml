@@ -1,0 +1,16 @@
+---
+tags:
+  - Stats
+summary: Get various statistics for visualizations
+responses:
+  200:
+    description: Stats object
+    schema:
+      type: object
+      properties:
+        class_distribution:
+          type: object
+        prediction_history:
+          type: array
+        accuracy_over_time:
+          type: array

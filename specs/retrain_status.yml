@@ -1,0 +1,20 @@
+---
+tags:
+  - Training
+summary: Get retraining status and progress
+responses:
+  200:
+    description: Retraining status
+    schema:
+      type: object
+      properties:
+        is_training:
+          type: boolean
+        progress:
+          type: integer
+        status:
+          type: string
+        last_trained:
+          type: string
+        error:
+          type: string

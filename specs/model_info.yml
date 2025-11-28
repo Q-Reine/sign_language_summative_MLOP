@@ -1,0 +1,24 @@
+---
+tags:
+  - Model
+summary: Get model information and uptime
+responses:
+  200:
+    description: Model info and statistics
+    schema:
+      type: object
+      properties:
+        uptime_seconds:
+          type: integer
+        uptime_hours:
+          type: number
+        prediction_count:
+          type: integer
+        start_time:
+          type: string
+        total_uploads:
+          type: integer
+        total_trainings:
+          type: integer
+        avg_confidence:
+          type: number
